@@ -1,0 +1,8 @@
+# Gizli anahtar ve yerel ortam dosyaları asla git'e eklenmez
+.env
+.env.*
+*.secret
+*.key
+*.log
+.DS_Store
+Thumbs.db
